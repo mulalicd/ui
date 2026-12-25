@@ -1,0 +1,473 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@layer base {
+  :root {
+    color-scheme: light;
+    /* SIPHON Typography Stacks (system fallbacks preserve strict CSP font-src 'self') */
+    --font-display: "Instrument Serif", "Iowan Old Style", "Palatino Linotype", Georgia, "Times New Roman", serif;
+    --font-sans: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    --font-mono: ui-monospace, "Cascadia Mono", "SFMono-Regular", Menlo, Monaco, Consolas, "Liberation Mono", monospace;
+
+    /* Warm Cream Light Palette */
+    --siphon-bg: #f6f1e7;
+    --siphon-bg-elevated: rgba(255, 252, 246, 0.72);
+    --siphon-surface: rgba(255, 252, 247, 0.66);
+    --siphon-surface-solid: #fcf9f2;
+    --siphon-surface-subtle: rgba(28, 25, 23, 0.035);
+    --siphon-surface-hover: rgba(28, 25, 23, 0.055);
+    --siphon-glass: rgba(255, 252, 246, 0.62);
+    --siphon-glass-strong: rgba(255, 252, 246, 0.8);
+    --siphon-border: rgba(28, 25, 23, 0.11);
+    --siphon-border-strong: rgba(28, 25, 23, 0.22);
+    --siphon-divider: rgba(28, 25, 23, 0.075);
+
+    --siphon-ink: #1c1917;
+    --siphon-ink-secondary: #44403c;
+    --siphon-ink-muted: #57534e;
+    --siphon-ink-subtle: #78716c;
+
+    --siphon-accent-bg: #1c1917;
+    --siphon-accent-hover: #292524;
+    --siphon-accent-ink: #faf7f2;
+
+    --siphon-pill-bg: #1c1917;
+    --siphon-pill-ink: #faf7f2;
+    --siphon-nav-inactive: #57534e;
+    --siphon-nav-hover: #1c1917;
+
+    --siphon-shadow-sm: 0 1px 2px rgba(28, 25, 23, 0.04), 0 8px 24px -12px rgba(28, 25, 23, 0.09);
+    --siphon-shadow-nav: 0 12px 36px -10px rgba(28, 25, 23, 0.14), 0 2px 6px rgba(28, 25, 23, 0.06);
+    --siphon-focus: #1c1917;
+
+    /* Semantic light tones */
+    --siphon-ok-bg: rgba(16, 185, 129, 0.1);
+    --siphon-ok-border: rgba(5, 150, 105, 0.28);
+    --siphon-ok-ink: #065f46;
+
+    --siphon-warn-bg: rgba(217, 119, 6, 0.1);
+    --siphon-warn-border: rgba(180, 83, 9, 0.3);
+    --siphon-warn-ink: #92400e;
+
+    --siphon-err-bg: rgba(220, 38, 38, 0.08);
+    --siphon-err-border: rgba(185, 28, 28, 0.28);
+    --siphon-err-ink: #991b1b;
+
+    /* Six ambient gradient orbs (Light — warm editorial wash) */
+    --orb-1: rgba(242, 182, 128, 0.58);
+    --orb-2: rgba(232, 174, 168, 0.52);
+    --orb-3: rgba(244, 218, 164, 0.62);
+    --orb-4: rgba(182, 208, 192, 0.48);
+    --orb-5: rgba(224, 170, 140, 0.46);
+    --orb-6: rgba(202, 194, 226, 0.44);
+    --orb-opacity: 0.78;
+  }
+
+  .dark {
+    color-scheme: dark;
+
+    /* Deep Black Dark Palette */
+    --siphon-bg: #070709;
+    --siphon-bg-elevated: rgba(18, 18, 22, 0.74);
+    --siphon-surface: rgba(19, 19, 24, 0.68);
+    --siphon-surface-solid: #111115;
+    --siphon-surface-subtle: rgba(255, 252, 246, 0.045);
+    --siphon-surface-hover: rgba(255, 252, 246, 0.075);
+    --siphon-glass: rgba(18, 18, 23, 0.66);
+    --siphon-glass-strong: rgba(22, 22, 28, 0.84);
+    --siphon-border: rgba(255, 252, 246, 0.11);
+    --siphon-border-strong: rgba(255, 252, 246, 0.24);
+    --siphon-divider: rgba(255, 252, 246, 0.08);
+
+    --siphon-ink: #f5f2ec;
+    --siphon-ink-secondary: #d6d3cd;
+    --siphon-ink-muted: #a8a29e;
+    --siphon-ink-subtle: #8d8781;
+
+    --siphon-accent-bg: #f5f2ec;
+    --siphon-accent-hover: #e7e2d9;
+    --siphon-accent-ink: #09090b;
+
+    --siphon-pill-bg: #f5f2ec;
+    --siphon-pill-ink: #09090b;
+    --siphon-nav-inactive: #b5b0a8;
+    --siphon-nav-hover: #f5f2ec;
+
+    --siphon-shadow-sm: 0 1px 0 rgba(255, 255, 255, 0.04) inset, 0 16px 40px -18px rgba(0, 0, 0, 0.72);
+    --siphon-shadow-nav: 0 1px 0 rgba(255, 255, 255, 0.08) inset, 0 18px 46px -12px rgba(0, 0, 0, 0.85);
+    --siphon-focus: #f5f2ec;
+
+    /* Semantic dark tones */
+    --siphon-ok-bg: rgba(16, 185, 129, 0.14);
+    --siphon-ok-border: rgba(52, 211, 153, 0.3);
+    --siphon-ok-ink: #a7f3d0;
+
+    --siphon-warn-bg: rgba(245, 158, 11, 0.14);
+    --siphon-warn-border: rgba(251, 191, 36, 0.32);
+    --siphon-warn-ink: #fde68a;
+
+    --siphon-err-bg: rgba(239, 68, 68, 0.14);
+    --siphon-err-border: rgba(248, 113, 113, 0.32);
+    --siphon-err-ink: #fecaca;
+
+    /* Six ambient gradient orbs (Dark — deep obsidian aurora) */
+    --orb-1: rgba(146, 86, 46, 0.42);
+    --orb-2: rgba(116, 52, 74, 0.38);
+    --orb-3: rgba(56, 62, 116, 0.46);
+    --orb-4: rgba(34, 88, 82, 0.38);
+    --orb-5: rgba(102, 58, 64, 0.34);
+    --orb-6: rgba(52, 78, 112, 0.38);
+    --orb-opacity: 0.82;
+  }
+
+  html,
+  body,
+  #root {
+    min-height: 100%;
+  }
+
+  html {
+    background-color: var(--siphon-bg);
+    overflow-x: clip;
+  }
+
+  body {
+    font-family: var(--font-sans);
+    background-color: var(--siphon-bg);
+    color: var(--siphon-ink);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    overflow-x: clip;
+    transition: background-color 280ms cubic-bezier(0.16, 1, 0.3, 1),
+      color 280ms cubic-bezier(0.16, 1, 0.3, 1);
+  }
+
+  .dark body {
+    letter-spacing: 0.006em;
+  }
+
+  code,
+  pre,
+  .font-mono {
+    font-family: var(--font-mono);
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--siphon-focus);
+    outline-offset: 2px;
+  }
+}
+
+/* SIPHON Display Heading Typography */
+.siphon-display {
+  font-family: var(--font-display);
+  font-weight: 400;
+  letter-spacing: -0.018em;
+  text-wrap: balance;
+}
+
+/* SIPHON Ambient Six-Orb Canvas */
+.siphon-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 0;
+  overflow: hidden;
+  pointer-events: none;
+  background-color: var(--siphon-bg);
+  transition: background-color 320ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.siphon-orb {
+  position: absolute;
+  border-radius: 9999px;
+  opacity: var(--orb-opacity);
+  will-change: transform;
+  pointer-events: none;
+  filter: blur(110px);
+}
+
+.siphon-orb-1 {
+  width: min(52vw, 680px);
+  height: min(52vw, 680px);
+  top: -18%;
+  left: -12%;
+  background: radial-gradient(circle, var(--orb-1) 0%, transparent 68%);
+  animation: siphon-drift-1 26s ease-in-out infinite alternate;
+}
+
+.siphon-orb-2 {
+  width: min(48vw, 620px);
+  height: min(48vw, 620px);
+  top: -14%;
+  right: -10%;
+  background: radial-gradient(circle, var(--orb-2) 0%, transparent 68%);
+  animation: siphon-drift-2 30s ease-in-out infinite alternate;
+}
+
+.siphon-orb-3 {
+  width: min(46vw, 580px);
+  height: min(46vw, 580px);
+  top: 28%;
+  left: 16%;
+  background: radial-gradient(circle, var(--orb-3) 0%, transparent 70%);
+  animation: siphon-drift-3 34s ease-in-out infinite alternate;
+}
+
+.siphon-orb-4 {
+  width: min(44vw, 560px);
+  height: min(44vw, 560px);
+  top: 34%;
+  right: -6%;
+  background: radial-gradient(circle, var(--orb-4) 0%, transparent 70%);
+  animation: siphon-drift-4 28s ease-in-out infinite alternate;
+}
+
+.siphon-orb-5 {
+  width: min(50vw, 640px);
+  height: min(50vw, 640px);
+  bottom: -20%;
+  left: -8%;
+  background: radial-gradient(circle, var(--orb-5) 0%, transparent 68%);
+  animation: siphon-drift-5 32s ease-in-out infinite alternate;
+}
+
+.siphon-orb-6 {
+  width: min(48vw, 600px);
+  height: min(48vw, 600px);
+  bottom: -18%;
+  right: 8%;
+  background: radial-gradient(circle, var(--orb-6) 0%, transparent 68%);
+  animation: siphon-drift-6 24s ease-in-out infinite alternate;
+}
+
+@keyframes siphon-drift-1 {
+  from { transform: translate3d(0, 0, 0) scale(1); }
+  to { transform: translate3d(8vw, 6vh, 0) scale(1.1); }
+}
+
+@keyframes siphon-drift-2 {
+  from { transform: translate3d(0, 0, 0) scale(1.04); }
+  to { transform: translate3d(-7vw, 9vh, 0) scale(0.96); }
+}
+
+@keyframes siphon-drift-3 {
+  from { transform: translate3d(0, 0, 0) scale(0.98); }
+  to { transform: translate3d(-6vw, -6vh, 0) scale(1.08); }
+}
+
+@keyframes siphon-drift-4 {
+  from { transform: translate3d(0, 0, 0) scale(1.02); }
+  to { transform: translate3d(-9vw, 5vh, 0) scale(0.94); }
+}
+
+@keyframes siphon-drift-5 {
+  from { transform: translate3d(0, 0, 0) scale(1); }
+  to { transform: translate3d(9vw, -7vh, 0) scale(1.09); }
+}
+
+@keyframes siphon-drift-6 {
+  from { transform: translate3d(0, 0, 0) scale(1.05); }
+  to { transform: translate3d(-6vw, -8vh, 0) scale(0.97); }
+}
+
+/* SIPHON Glassmorphism & Surface Primitives */
+.siphon-glass-nav {
+  background-color: var(--siphon-glass);
+  border: 1px solid var(--siphon-border);
+  box-shadow: var(--siphon-shadow-nav);
+  backdrop-filter: blur(22px) saturate(145%);
+  -webkit-backdrop-filter: blur(22px) saturate(145%);
+  transition: background-color 240ms cubic-bezier(0.16, 1, 0.3, 1),
+    border-color 240ms cubic-bezier(0.16, 1, 0.3, 1),
+    box-shadow 240ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.siphon-card {
+  background-color: var(--siphon-surface);
+  border: 1px solid var(--siphon-border);
+  box-shadow: var(--siphon-shadow-sm);
+  backdrop-filter: blur(18px) saturate(135%);
+  -webkit-backdrop-filter: blur(18px) saturate(135%);
+  border-radius: 1.125rem;
+  transition: background-color 220ms cubic-bezier(0.16, 1, 0.3, 1),
+    border-color 220ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.siphon-card-muted {
+  background-color: var(--siphon-surface-subtle);
+  border: 1px solid var(--siphon-divider);
+  border-radius: 0.75rem;
+}
+
+.siphon-divider {
+  border-color: var(--siphon-divider);
+}
+
+.siphon-border {
+  border-color: var(--siphon-border);
+}
+
+.siphon-table-head {
+  background-color: var(--siphon-surface-subtle);
+  border-bottom: 1px solid var(--siphon-border);
+  color: var(--siphon-ink-muted);
+}
+
+.siphon-table-row {
+  border-bottom: 1px solid var(--siphon-divider);
+  transition: background-color 160ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.siphon-table-row:last-child {
+  border-bottom: 0;
+}
+
+.siphon-table-row:hover {
+  background-color: var(--siphon-surface-hover);
+}
+
+.siphon-input {
+  background-color: var(--siphon-glass-strong);
+  border: 1px solid var(--siphon-border-strong);
+  color: var(--siphon-ink);
+  border-radius: 0.65rem;
+  transition: border-color 160ms cubic-bezier(0.16, 1, 0.3, 1),
+    background-color 160ms cubic-bezier(0.16, 1, 0.3, 1),
+    box-shadow 160ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.siphon-input::placeholder {
+  color: var(--siphon-ink-subtle);
+}
+
+.siphon-input:hover {
+  border-color: var(--siphon-ink-subtle);
+}
+
+.siphon-input:focus-visible {
+  outline: 2px solid var(--siphon-focus);
+  outline-offset: -1px;
+  border-color: transparent;
+}
+
+.siphon-btn-primary {
+  background-color: var(--siphon-accent-bg);
+  color: var(--siphon-accent-ink);
+  border-radius: 0.65rem;
+  transition: background-color 160ms cubic-bezier(0.16, 1, 0.3, 1),
+    transform 160ms cubic-bezier(0.16, 1, 0.3, 1),
+    opacity 160ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.siphon-btn-primary:hover:not(:disabled) {
+  background-color: var(--siphon-accent-hover);
+  transform: translateY(-1px);
+}
+
+.siphon-btn-primary:active:not(:disabled) {
+  transform: translateY(0);
+}
+
+.siphon-btn-secondary {
+  background-color: var(--siphon-glass);
+  color: var(--siphon-ink);
+  border: 1px solid var(--siphon-border-strong);
+  border-radius: 0.65rem;
+  transition: background-color 160ms cubic-bezier(0.16, 1, 0.3, 1),
+    border-color 160ms cubic-bezier(0.16, 1, 0.3, 1),
+    transform 160ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.siphon-btn-secondary:hover:not(:disabled) {
+  background-color: var(--siphon-surface-hover);
+  border-color: var(--siphon-ink-muted);
+  transform: translateY(-1px);
+}
+
+.siphon-btn-secondary:active:not(:disabled) {
+  transform: translateY(0);
+}
+
+.siphon-alert-error {
+  background-color: var(--siphon-err-bg);
+  border: 1px solid var(--siphon-err-border);
+  color: var(--siphon-err-ink);
+  border-radius: 0.75rem;
+}
+
+.siphon-alert-ok {
+  background-color: var(--siphon-ok-bg);
+  border: 1px solid var(--siphon-ok-border);
+  color: var(--siphon-ok-ink);
+  border-radius: 0.75rem;
+}
+
+.siphon-alert-warn {
+  background-color: var(--siphon-warn-bg);
+  border: 1px solid var(--siphon-warn-border);
+  color: var(--siphon-warn-ink);
+  border-radius: 0.75rem;
+}
+
+/* Smooth page enter transition (compositor-only) */
+@keyframes siphon-page-enter {
+  from {
+    opacity: 0;
+    transform: translate3d(0, 10px, 0);
+  }
+  to {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+.siphon-page-enter {
+  animation: siphon-page-enter 280ms cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+/* File input styling */
+.siphon-file-input::file-selector-button {
+  margin-right: 0.875rem;
+  padding: 0.5rem 0.875rem;
+  border-radius: 0.55rem;
+  border: 1px solid var(--siphon-border-strong);
+  background-color: var(--siphon-glass);
+  color: var(--siphon-ink);
+  font-size: 0.75rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background-color 160ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.siphon-file-input::file-selector-button:hover {
+  background-color: var(--siphon-surface-hover);
+}
+
+/* Select option contrast safeguard across OS themes */
+select.siphon-input option {
+  background-color: var(--siphon-surface-solid);
+  color: var(--siphon-ink);
+}
+
+/* Reduced Motion Compliance */
+@media (prefers-reduced-motion: reduce) {
+  .siphon-orb {
+    animation: none !important;
+    transform: none !important;
+  }
+
+  .siphon-page-enter {
+    animation: none !important;
+    opacity: 1 !important;
+    transform: none !important;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

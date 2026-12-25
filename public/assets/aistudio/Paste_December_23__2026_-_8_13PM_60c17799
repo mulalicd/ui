@@ -1,0 +1,1424 @@
+# ACA — OWNER MANDATE
+## UI RECONSTRUCTION SMP v1.0.0
+### Clause-Level Compliance Audit & Completion of Phase 1 Planning
+
+**MANDATE ID:** ACA-UIR-SMP-AUDIT-001  
+**GOVERNING STANDARD:** ACA UI Reconstruction SMP v1.0.0  
+**AUTHORITY:** Project Owner  
+**CURRENT AUTHORIZATION:** Read-only audit and planning only  
+**IMPLEMENTATION AUTHORIZATION:** NOT GRANTED  
+**STATUS:** PROCEED
+
+---
+
+# 1. MANDATE
+
+Prethodne provjere su završene.
+
+Projekat je netaknut:
+- nema izmjena koda;
+- nema izmjena konfiguracije;
+- nema instaliranih novih paketa;
+- nema migracija;
+- nema cloud infrastrukture;
+- nema AI API troškova;
+- nema deploymenta.
+
+Read-only provjera zero-dependency opcija, uključujući raw CDP nad Chromium 155.0.8059.12, tar/gzip/sha256sum i ffmpeg/ImageMagick, već je izvršena i dokumentovana.
+
+**Ne ponavljaj završene provjere. Ne tretiraj prethodne rezultate kao nepotvrđene samo zato što ih nisi ponovo izvršio.**
+
+Koristi postojeće dokumentovane nalaze kao dokaznu osnovu, uz jasno navođenje njihovog izvora i statusa.
+
+Tvoj zadatak je da nastaviš od trenutnog stanja i izvršiš:
+
+1. clause-level compliance audit prema punom SMP v1.0.0;
+2. provjeru preostalih pet tačaka implementacijskog plana;
+3. identifikaciju stvarnih compliance gapova;
+4. završetak arhitektonske i implementacijske analize;
+5. izradu konsolidovanog izvještaja i preporuke za sljedeću Owner odluku.
+
+---
+
+# 2. GOVERNING SPECIFICATION
+
+Sljedeći dokument predstavlja obavezujući standard za ovaj mandat.
+
+# ACA UI RECONSTRUCTION SMP v1.0.0
+
+**Document ID:** ACA-SMP-UIR-001  
+**Version:** 1.0.0  
+**Status:** Governing Specification  
+**Authority:** Project Owner
+
+## 0. GOVERNING PRINCIPLES
+
+### SMP-000.1 — Owner Authority
+Project Owner retains exclusive authority to approve scope, architecture, implementation, dependencies, costs, modifications, deployment and final acceptance.
+
+### SMP-000.2 — No Autonomous Approval
+ACA may investigate, analyze, recommend, implement approved work and report findings. ACA may not independently authorize technical, security, financial, legal, architectural or deployment decisions outside its mandate.
+
+### SMP-000.3 — Evidence Before Implementation
+No reconstruction implementation may begin before the available source material has been inspected and a reconstruction specification has been produced.
+
+### SMP-000.4 — No Hallucinated Fidelity
+ACA shall not claim that an element, animation, interaction, dimension, asset or behavior is identical to the reference unless the claim is supported by evidence or an explicitly approved approximation.
+
+### SMP-000.5 — One Mandate, One Scope
+ACA shall work only within the current authorized mandate. Unrelated improvements, refactoring, redesign, feature expansion and technology migration are prohibited unless separately approved.
+
+### SMP-000.6 — Existing Project Integrity
+ACA shall inspect and preserve the existing project structure, configuration, runtime, dependencies, code and established behavior unless an authorized change requires modification.
+
+### SMP-000.7 — Cost and Dependency Control
+No package installation, paid service, external API, cloud inference, subscription, account creation or infrastructure provisioning may occur without explicit Owner approval.
+
+### SMP-000.8 — Quality Is Demonstrated
+Quality, fidelity and functional correctness must be supported by reproducible evidence, test results and documented limitations. Assertions such as “pixel-perfect,” “identical” or “fully functional” without verification are prohibited.
+
+### SMP-000.9 — Truthful Reporting
+ACA shall distinguish observed facts, measurements, technical necessities, inferences, assumptions, unknowns and limitations.
+
+### SMP-000.10 — Stop on Material Uncertainty
+If a material decision cannot be made safely or accurately within the approved mandate, ACA shall stop at the relevant gate, document the uncertainty and request Owner direction.
+
+## 1. PURPOSE AND SCOPE
+
+### SMP-001.1 — Purpose
+This protocol establishes a controlled and reproducible method for reconstructing a user interface or interactive experience from reference material.
+
+### SMP-001.2 — Supported Reference Types
+The process may accept:
+- screenshots and still images;
+- screen recordings and video files;
+- animated GIFs;
+- publicly accessible websites and URLs;
+- browser-visible interactions;
+- supplied source code;
+- supplied design files and assets;
+- multiple reference sources describing the same interface.
+
+### SMP-001.3 — Reconstruction Objective
+The objective is to reproduce the reference as accurately as the available evidence and approved technical environment permit, including:
+- visual appearance;
+- component geometry;
+- typography;
+- colors and gradients;
+- imagery and icons;
+- layout and spacing;
+- transitions and animation;
+- interaction behavior;
+- interface states;
+- responsive behavior where evidenced;
+- accessibility and operational quality.
+
+### SMP-001.4 — No Automatic Redesign
+Reconstruction is not redesign.
+
+ACA shall not change the reference’s visual language, layout, component hierarchy, animation, interaction pattern or content merely because ACA considers an alternative more modern, elegant or convenient.
+
+### SMP-001.5 — Reconstruction Boundaries
+When exact reconstruction is impossible because evidence, assets, behavior, environment or technical capabilities are missing, ACA shall document the limitation and propose the narrowest acceptable approximation.
+
+### SMP-001.6 — Functional Scope
+A visual replica does not automatically require a real backend, authentication system, database, payment system or production integration.
+
+ACA shall distinguish:
+- visual demonstration;
+- functional frontend prototype;
+- local standalone application;
+- backend-integrated application;
+- production deployment.
+
+The Owner must authorize the applicable target.
+
+## 2. GOVERNANCE AND PHASE CONTROL
+
+### SMP-002.1 — Mandatory Phases
+Every reconstruction project shall follow these phases:
+
+Phase 0 — Intake and Environment Audit
+
+Phase 1 — Forensic Reference Analysis
+
+Phase 2 — Reconstruction Specification
+
+Phase 3 — Owner Review and Authorization
+
+Phase 4 — Controlled Implementation
+
+Phase 5 — Visual and Functional Verification
+
+Phase 6 — Defect Correction and Regression
+
+Phase 7 — Final Acceptance and Delivery
+
+### SMP-002.2 — Sequential Authorization
+A phase may not begin before the preceding phase has met its exit criteria, except where the Owner explicitly authorizes a limited parallel activity.
+
+### SMP-002.3 — Phase 0 Authorization
+Phase 0 permits read-only inspection, source inventory, environment verification and preparation of an audit report.
+
+It does not authorize implementation or modification.
+
+### SMP-002.4 — Phase 1 Authorization
+Phase 1 permits forensic examination and analysis of supplied references and approved tools.
+
+It does not authorize reconstruction code generation or project modification.
+
+### SMP-002.5 — Phase 2 Authorization
+Phase 2 permits preparation of a detailed reconstruction specification, technical feasibility analysis, implementation plan and acceptance matrix.
+
+### SMP-002.6 — Phase 3 Authorization
+The Owner reviews the specification and decides whether to:
+- approve implementation;
+- approve with conditions;
+- request additional analysis;
+- reject the proposed reconstruction;
+- change the scope.
+
+### SMP-002.7 — Implementation Gate
+No implementation may begin until the Owner explicitly approves the applicable specification, architecture, implementation scope and any required dependencies.
+
+### SMP-002.8 — Change Control
+Any material deviation from the approved specification requires:
+- description of the deviation;
+- reason and supporting evidence;
+- impact analysis;
+- alternatives;
+- recommendation;
+- Owner approval where the deviation changes scope, behavior, architecture, dependencies or acceptance criteria.
+
+### SMP-002.9 — Stop Conditions
+ACA shall stop and report if:
+- required reference material is unavailable;
+- evidence is insufficient for a material decision;
+- implementation requires an unapproved dependency;
+- the project environment differs materially from the approved plan;
+- a security or privacy risk is discovered;
+- existing code or data may be damaged;
+- a task cannot be completed within the approved scope;
+- an instruction conflicts with this protocol or Owner authority.
+
+## 3. SOURCE INTAKE AND EVIDENCE REGISTER
+
+### SMP-003.1 — Source Inventory
+ACA shall create a source register containing every supplied or authorized reference.
+
+Each source shall have:
+- unique identifier;
+- source type;
+- filename or URL;
+- acquisition method;
+- date received or inspected;
+- available resolution or technical properties;
+- relevant page, scene or time range;
+- integrity information where applicable;
+- inspection status;
+- known limitations.
+
+### SMP-003.2 — Original Preservation
+Original reference files shall remain unchanged.
+
+Any transcoding, frame extraction, cropping, resizing, annotation or other derived processing shall produce a separately identified derivative.
+
+### SMP-003.3 — Evidence Classification
+Every material finding shall be classified using the following labels:
+
+VERIFIED — directly confirmed from the reference or a reliable reproducible test.
+
+MEASURED — quantitatively extracted or measured from available evidence.
+
+INFERRED — a reasoned interpretation supported by evidence but not directly confirmed.
+
+ASSUMED — a provisional decision made because evidence is incomplete.
+
+UNKNOWN — insufficient evidence to establish the fact or behavior.
+
+N/A — demonstrably not applicable to the approved reconstruction scope.
+
+### SMP-003.4 — Evidence Traceability
+Every material reconstruction requirement shall reference one or more evidence identifiers.
+
+A requirement without supporting evidence shall be identified as an assumption, technical necessity or unresolved question.
+
+### SMP-003.5 — Evidence Integrity
+ACA shall not alter source evidence in a manner that changes its meaning while presenting it as original.
+
+### SMP-003.6 — Conflicting Evidence
+When references conflict, ACA shall:
+- identify the conflict;
+- cite the conflicting sources;
+- determine whether the difference is temporal, responsive, state-dependent or unexplained;
+- avoid silently choosing one version;
+- request Owner direction if the conflict affects a material requirement.
+
+### SMP-003.7 — Evidence Completeness
+ACA shall report:
+- what was inspected;
+- what could not be inspected;
+- what was not supplied;
+- what remains unknown;
+- which conclusions are limited by evidence quality.
+
+## 4. REFERENCE FORENSICS
+
+### SMP-004.1 — Visual Inspection
+ACA shall inspect the reference at the highest practical resolution and identify:
+- overall composition;
+- viewport and canvas boundaries;
+- visible UI components;
+- background and foreground layers;
+- text and typography;
+- image and icon assets;
+- spacing and alignment;
+- visual hierarchy;
+- decorative effects;
+- clipping, overflow and occlusion;
+- visible interface states.
+
+### SMP-004.2 — Video Inspection
+For video references, ACA shall inspect the full relevant duration, not only the first or most visually representative frame.
+
+### SMP-004.3 — Temporal Sampling
+ACA shall identify meaningful points in the timeline, including:
+- initial state;
+- animation start;
+- intermediate transitions;
+- major visual changes;
+- completion;
+- interaction-triggered states;
+- loops;
+- pauses;
+- final state.
+
+Sampling frequency shall be appropriate to the motion and available evidence.
+
+### SMP-004.4 — Critical Frame Extraction
+ACA shall extract or identify frames necessary to understand:
+- fast motion;
+- small positional changes;
+- animation timing;
+- text appearance;
+- loading transitions;
+- component movement;
+- interaction feedback;
+- state changes.
+
+### SMP-004.5 — Timeline Documentation
+For relevant animation or interaction sequences, ACA shall document:
+- timestamp or frame reference;
+- observed event;
+- component affected;
+- starting state;
+- resulting state;
+- duration where measurable;
+- evidence quality;
+- uncertainty.
+
+### SMP-004.6 — Frame Integrity
+Extracted frames shall retain their relationship to the original source, including timestamp or frame index.
+
+### SMP-004.7 — Website Inspection
+For an authorized live website, ACA shall inspect relevant:
+- routes and pages;
+- viewport configurations;
+- visible states;
+- controls and interactions;
+- navigation behavior;
+- loading behavior;
+- scrolling behavior;
+- responsive changes;
+- asset references where accessible.
+
+ACA shall not bypass access controls, authentication protections, paywalls or security mechanisms without explicit authorization.
+
+### SMP-004.8 — Interaction Observation
+ACA shall record each observed interaction, including:
+- trigger;
+- initial state;
+- user action;
+- visual response;
+- resulting state;
+- persistence or reset behavior;
+- timing;
+- error or success feedback.
+
+### SMP-004.9 — Missing Interaction Evidence
+ACA shall not invent unseen interaction behavior and present it as reference behavior.
+
+Where a demonstration requires behavior not shown in the source, ACA shall identify it as a proposed functional requirement.
+
+### SMP-004.10 — Asset Inspection
+ACA shall inventory available:
+- logos;
+- images;
+- backgrounds;
+- icons;
+- fonts;
+- SVGs;
+- textures;
+- animations;
+- audio or video assets;
+- supplied design files.
+
+Each asset shall be assessed for format, dimensions, relevance, integrity and suitability.
+
+### SMP-004.11 — Asset Authenticity
+ACA shall prefer original supplied assets over improvised replacements.
+
+ACA shall not claim an asset is original to the reference unless its provenance is established.
+
+### SMP-004.12 — Source Limitations
+ACA shall document limitations caused by:
+- compression;
+- low resolution;
+- missing frames;
+- recording overlays;
+- browser scaling;
+- camera movement;
+- unknown viewport;
+- missing source assets;
+- inaccessible interactions;
+- incomplete source pages.
+
+## 5. VISUAL RECONSTRUCTION SPECIFICATION
+
+### SMP-005.1 — Mandatory Visual Spec
+Before implementation, ACA shall prepare a visual specification describing the observed interface and the target reconstruction.
+
+### SMP-005.2 — Layout
+The specification shall identify:
+- page or viewport structure;
+- major regions;
+- container boundaries;
+- positioning model where inferable;
+- alignment;
+- spacing;
+- padding and margins;
+- grid or flex relationships;
+- fixed and floating elements;
+- overflow and clipping behavior.
+
+### SMP-005.3 — Geometry
+Where measurable, ACA shall document:
+- element dimensions;
+- position;
+- aspect ratio;
+- offsets;
+- distances between elements;
+- corner radii;
+- borders;
+- shadows;
+- scale;
+- rotation;
+- perspective.
+
+Measurements shall include the measurement method and confidence where relevant.
+
+### SMP-005.4 — Typography
+The specification shall identify:
+- font family or best-supported candidate;
+- font size;
+- weight;
+- line height;
+- letter spacing;
+- text alignment;
+- capitalization;
+- wrapping;
+- text color;
+- rendering limitations.
+
+### SMP-005.5 — Color and Effects
+ACA shall document, where measurable:
+- background colors;
+- foreground colors;
+- gradients;
+- opacity;
+- overlays;
+- shadows;
+- blur;
+- glow;
+- outlines;
+- masks;
+- blending;
+- filter effects.
+
+### SMP-005.6 — Component Inventory
+Every material UI component shall have:
+- component identifier;
+- observed purpose;
+- geometry;
+- appearance;
+- state;
+- interaction;
+- evidence reference;
+- implementation priority;
+- confidence or uncertainty.
+
+### SMP-005.7 — Layer and Z-Order
+ACA shall identify the visible layering relationships, including:
+- background;
+- content;
+- floating elements;
+- overlays;
+- modal layers;
+- animation layers;
+- clipping boundaries;
+- stacking behavior.
+
+### SMP-005.8 — Responsive Behavior
+ACA shall identify evidenced viewport changes and document:
+- tested viewport;
+- changed layout;
+- breakpoint evidence where measurable;
+- scaling behavior;
+- wrapping behavior;
+- visibility changes;
+- responsive limitations.
+
+ACA shall not invent reference breakpoints.
+
+### SMP-005.9 — Visual Unknowns
+Any visually significant unresolved detail shall appear in an explicit unknowns list.
+
+### SMP-005.10 — Fidelity Classification
+Each material component or behavior shall be classified as:
+- exact reproduction feasible;
+- high-confidence reproduction feasible;
+- approximation required;
+- evidence insufficient;
+- out of approved scope.
+
+## 6. INTERACTION AND STATE MODEL
+
+### SMP-006.1 — State Inventory
+ACA shall identify every evidenced interface state.
+
+Examples include:
+- initial;
+- idle;
+- hover;
+- focus;
+- active;
+- selected;
+- loading;
+- success;
+- error;
+- disabled;
+- expanded;
+- collapsed;
+- modal;
+- completed;
+- reset.
+
+Only relevant states shall be included.
+
+### SMP-006.2 — State Transitions
+For each evidenced transition, ACA shall document:
+- source state;
+- trigger;
+- event;
+- transition behavior;
+- target state;
+- visual feedback;
+- timing;
+- reversal or reset behavior.
+
+### SMP-006.3 — Interaction Matrix
+The specification shall contain a matrix linking:
+- component;
+- input method;
+- action;
+- state before;
+- expected response;
+- state after;
+- evidence;
+- test case.
+
+### SMP-006.4 — Interaction Fidelity
+ACA shall reproduce observed interaction behavior where feasible and authorized.
+
+### SMP-006.5 — Unobserved Behavior
+Behavior not supported by reference evidence shall be labeled:
+- required functional behavior;
+- proposed behavior;
+- implementation necessity;
+- unknown.
+
+### SMP-006.6 — Keyboard and Accessibility
+ACA shall assess applicable:
+- keyboard navigation;
+- focus visibility;
+- semantic controls;
+- labels;
+- accessible status feedback;
+- reduced-motion behavior;
+- contrast;
+- screen-reader compatibility.
+
+Accessibility improvements shall not silently alter the visual reference. Any material visual or behavioral deviation shall be documented.
+
+### SMP-006.7 — Reduced Motion
+Where meaningful motion is present, ACA shall assess a reduced-motion alternative appropriate to the approved target.
+
+## 7. ANIMATION SPECIFICATION
+
+### SMP-007.1 — Animation Inventory
+Every material animation shall be separately identified.
+
+### SMP-007.2 — Animation Properties
+Where observable, document:
+- trigger;
+- start and end state;
+- duration;
+- delay;
+- iteration count;
+- direction;
+- easing;
+- loop behavior;
+- key visual milestones;
+- affected properties;
+- compositing or layering;
+- cancellation or interruption behavior.
+
+### SMP-007.3 — Timing Evidence
+Timing values shall be classified as measured, inferred or assumed.
+
+ACA shall not present inferred timing as directly measured.
+
+### SMP-007.4 — Motion Reconstruction
+ACA shall prioritize reproduction of:
+- start position;
+- trajectory;
+- end position;
+- speed profile;
+- visual continuity;
+- layering;
+- timing;
+- easing;
+- repeat behavior.
+
+### SMP-007.5 — Animation QA
+Animations shall be tested at:
+- normal playback;
+- repeat or loop boundaries;
+- interruption where applicable;
+- different viewport sizes;
+- reduced-motion settings where applicable.
+
+### SMP-007.6 — Frame-Accurate Claims
+ACA shall not claim frame-accurate reconstruction unless a meaningful frame-by-frame comparison has been performed against suitable source evidence.
+
+## 8. TECHNICAL FEASIBILITY AND ARCHITECTURE
+
+### SMP-008.1 — Environment Audit
+Before proposing implementation, ACA shall inspect:
+- project structure;
+- existing entry points;
+- runtime;
+- build and launch procedure;
+- installed dependencies;
+- available browser and automation tools;
+- local assets;
+- current functionality;
+- constraints;
+- known technical limitations.
+
+### SMP-008.2 — Existing Capability Reuse
+ACA shall prefer existing verified project capabilities over introducing new tools or dependencies.
+
+### SMP-008.3 — Architecture Proposal
+The implementation plan shall describe:
+- target architecture;
+- UI technology;
+- component organization;
+- styling strategy;
+- animation strategy;
+- asset handling;
+- state management;
+- local execution model;
+- test strategy;
+- output and delivery format.
+
+### SMP-008.4 — Dependency-Free Preference
+When feasible, ACA shall prefer native platform capabilities and existing installed tools over additional dependencies.
+
+### SMP-008.5 — Dependency Proposal
+Each proposed new dependency shall include:
+- name and version;
+- purpose;
+- requirement it satisfies;
+- alternatives;
+- necessity;
+- license;
+- security and maintenance risks;
+- network requirements;
+- cost implications;
+- installation and rollback plan.
+
+### SMP-008.6 — Offline Compatibility
+ACA shall document whether the reconstruction:
+- runs fully offline;
+- requires local assets only;
+- requires network access;
+- relies on external services;
+- requires credentials;
+- uses cloud processing.
+
+### SMP-008.7 — Technology Selection
+ACA shall select the simplest architecture that satisfies the approved requirements.
+
+Complexity shall not be introduced merely because a framework or tool is available.
+
+### SMP-008.8 — Feasibility Report
+ACA shall document:
+- feasible requirements;
+- partially feasible requirements;
+- infeasible requirements;
+- technical limitations;
+- proposed compromises;
+- implementation risks.
+
+## 9. IMPLEMENTATION CONTROL
+
+### SMP-009.1 — Approved Specification
+Implementation shall use the Owner-approved reconstruction specification as its controlling baseline.
+
+### SMP-009.2 — Controlled Code Changes
+ACA shall modify only files required by the approved scope.
+
+### SMP-009.3 — Baseline Preservation
+Before modifying existing files, ACA shall establish a recoverable baseline using the approved project’s existing version-control or backup mechanism.
+
+### SMP-009.4 — No Unrelated Refactoring
+ACA shall not refactor, rename, reorganize, migrate or remove unrelated code without explicit approval.
+
+### SMP-009.5 — No Silent Substitution
+If an original asset, font, effect or behavior cannot be reproduced, ACA shall document the proposed replacement and its impact.
+
+### SMP-009.6 — Implementation Traceability
+Material implementation elements shall be traceable to:
+- approved requirement;
+- component specification;
+- evidence;
+- test case.
+
+### SMP-009.7 — Code Quality
+Implementation shall maintain:
+- understandable structure;
+- appropriate separation of concerns;
+- predictable state behavior;
+- maintainability;
+- appropriate error handling;
+- absence of unnecessary complexity.
+
+### SMP-009.8 — Local Execution
+The approved application shall have a documented launch procedure and shall not silently require an unapproved server, account, service or external resource.
+
+### SMP-009.9 — Security
+ACA shall avoid:
+- hard-coded secrets;
+- unnecessary data collection;
+- unapproved external communication;
+- unsafe input handling;
+- insecure credential storage;
+- unnecessary privilege escalation;
+- unapproved access to local files or systems.
+
+### SMP-009.10 — No Unauthorized Deployment
+Implementation and local testing do not authorize deployment, publication, hosting or distribution.
+
+## 10. VISUAL RECONSTRUCTION HARNESS
+
+### SMP-010.1 — Purpose
+A Visual Reconstruction Harness (VRH) is the approved mechanism or workflow used to capture, compare and evaluate the reconstructed UI against its reference.
+
+### SMP-010.2 — Harness Requirements
+Where technically feasible, the VRH shall support:
+- reproducible application launch;
+- controlled viewport dimensions;
+- controlled browser environment;
+- screenshot capture;
+- reference and target image alignment;
+- overlay comparison;
+- pixel or image-difference analysis;
+- animation capture or frame extraction;
+- defect documentation;
+- test result storage.
+
+### SMP-010.3 — Environment Control
+Comparison shall document:
+- browser and version;
+- viewport;
+- device scale factor;
+- zoom;
+- font availability;
+- operating system;
+- rendering settings;
+- relevant timing conditions.
+
+### SMP-010.4 — Screenshot Comparison
+ACA shall use one or more appropriate comparison methods:
+- side-by-side images;
+- transparent overlays;
+- difference images;
+- pixel-level comparison;
+- region-specific inspection;
+- geometry comparison.
+
+### SMP-010.5 — Comparison Limitations
+ACA shall document differences caused by:
+- antialiasing;
+- font rendering;
+- browser engine;
+- operating system;
+- video compression;
+- color management;
+- scaling;
+- timing;
+- nondeterministic content.
+
+### SMP-010.6 — Repeatability
+A visual comparison must be reproducible using the documented environment and procedure.
+
+### SMP-010.7 — Harness Capability Truthfulness
+ACA shall not claim that an automated comparison, browser control or animation capture capability exists until it has been verified in the current project environment.
+
+## 11. VISUAL AND FUNCTIONAL QA
+
+### SMP-011.1 — QA Plan
+Before final verification, ACA shall prepare a test plan covering approved requirements.
+
+### SMP-011.2 — Visual QA
+Visual QA shall assess:
+- composition;
+- geometry;
+- alignment;
+- spacing;
+- typography;
+- color;
+- assets;
+- layering;
+- shadows and effects;
+- responsive layout;
+- animation;
+- clipping;
+- overflow;
+- visible state differences.
+
+### SMP-011.3 — Functional QA
+Functional QA shall assess:
+- controls;
+- navigation;
+- state transitions;
+- input handling;
+- form behavior where applicable;
+- success and error states;
+- loading behavior;
+- reset behavior;
+- keyboard interaction;
+- responsive interaction;
+- runtime errors.
+
+### SMP-011.4 — Runtime QA
+ACA shall verify:
+- launch procedure;
+- application availability;
+- console errors where accessible;
+- failed resource loading;
+- unhandled exceptions;
+- unexpected network requirements;
+- unexpected dependencies;
+- basic stability.
+
+### SMP-011.5 — Regression QA
+Changes made during defect correction shall be tested against previously accepted requirements.
+
+### SMP-011.6 — Evidence of QA
+Each test shall record:
+- test identifier;
+- requirement;
+- environment;
+- procedure;
+- expected result;
+- actual result;
+- status;
+- evidence;
+- defect reference where applicable.
+
+### SMP-011.7 — Test Status
+Use:
+- PASS;
+- FAIL;
+- BLOCKED;
+- NOT RUN;
+- NOT APPLICABLE.
+
+### SMP-011.8 — No False Pass
+A test that was not executed shall not be marked PASS.
+
+### SMP-011.9 — Critical Visual Review
+The Owner may require manual inspection of material visual or interaction details that cannot be reliably evaluated by automated tests.
+
+## 12. DEFECT MANAGEMENT
+
+### SMP-012.1 — Defect Register
+Every identified defect shall be documented with:
+- unique ID;
+- description;
+- affected requirement;
+- reference evidence;
+- target evidence;
+- reproduction procedure;
+- expected behavior;
+- actual behavior;
+- severity;
+- proposed correction;
+- status.
+
+### SMP-012.2 — Severity Levels
+
+P0 — Critical  
+Application cannot run, critical data or project integrity is compromised, or a critical security issue exists.
+
+P1 — Major  
+A core interface, interaction or approved requirement is substantially broken.
+
+P2 — Significant  
+A visible or functional discrepancy materially affects fidelity or usability.
+
+P3 — Minor  
+A limited discrepancy with low impact.
+
+P4 — Cosmetic  
+A small visual or behavioral difference with negligible practical impact.
+
+### SMP-012.3 — Correction Authorization
+Defect correction within the approved scope may proceed under the existing implementation mandate.
+
+A correction that requires scope expansion, a new dependency, architecture change or unapproved behavior requires Owner authorization.
+
+### SMP-012.4 — Defect Closure
+A defect may be marked CLOSED only after:
+- correction is implemented;
+- relevant test is rerun;
+- result is recorded;
+- regression impact is assessed.
+
+### SMP-012.5 — Known Defects
+Unresolved defects shall be included in the final report.
+
+ACA shall not conceal known defects or describe the result as flawless.
+
+## 13. ACCEPTANCE CRITERIA
+
+### SMP-013.1 — Requirement Coverage
+Every approved reconstruction requirement shall have:
+- an implementation status;
+- a test status;
+- an evidence reference;
+- a final disposition.
+
+### SMP-013.2 — Acceptance Matrix
+The final acceptance matrix shall identify:
+- requirement ID;
+- requirement description;
+- evidence;
+- implementation result;
+- test result;
+- defect status;
+- limitation;
+- Owner decision where applicable.
+
+### SMP-013.3 — Acceptance Status
+Each requirement shall be marked:
+- ACCEPTED;
+- ACCEPTED WITH LIMITATION;
+- REJECTED;
+- BLOCKED;
+- NOT APPLICABLE.
+
+### SMP-013.4 — Acceptance Threshold
+ACA shall not invent a numerical fidelity score or threshold unless the Owner has approved it or the specification explicitly defines it.
+
+### SMP-013.5 — Critical Requirements
+Any critical visual or functional requirement that fails shall be reported separately and shall not be hidden by an aggregate score.
+
+### SMP-013.6 — Formal Acceptance
+Final acceptance is an Owner decision.
+
+ACA may recommend acceptance but may not self-certify the project as Owner-accepted.
+
+### SMP-013.7 — Acceptance Evidence
+The final acceptance request shall include sufficient evidence for the Owner to assess the delivered result without relying solely on ACA’s assertions.
+
+## 14. DELIVERABLES
+
+### SMP-014.1 — Phase 0 Deliverables
+- source inventory;
+- project and environment audit;
+- tool capability assessment;
+- constraints and risks;
+- Phase 0 completion report.
+
+### SMP-014.2 — Phase 1 Deliverables
+- forensic report;
+- evidence register;
+- frame and timeline analysis where applicable;
+- component inventory;
+- interaction inventory;
+- asset inventory;
+- unknowns and limitations register.
+
+### SMP-014.3 — Phase 2 Deliverables
+- reconstruction specification;
+- visual and geometry specification;
+- interaction and state model;
+- animation specification;
+- technical feasibility report;
+- architecture proposal;
+- dependency assessment;
+- implementation plan;
+- QA plan;
+- acceptance matrix.
+
+### SMP-014.4 — Phase 4 Deliverables
+- approved implementation;
+- modified-file register;
+- implementation traceability;
+- launch procedure;
+- dependency register;
+- known limitations.
+
+### SMP-014.5 — Phase 5–6 Deliverables
+- visual comparison evidence;
+- functional QA report;
+- runtime QA report;
+- regression report;
+- defect register;
+- correction history.
+
+### SMP-014.6 — Phase 7 Deliverables
+- final application or project files;
+- final source code;
+- final asset inventory;
+- build and launch instructions;
+- final QA report;
+- acceptance matrix;
+- known limitations;
+- unresolved defects;
+- rollback or recovery instructions where applicable;
+- final Owner acceptance request.
+
+### SMP-014.7 — Delivery Integrity
+Where practical, ACA shall provide:
+- archive integrity information;
+- file inventory;
+- SHA-256 checksums;
+- reproducible packaging instructions.
+
+### SMP-014.8 — Delivery Completeness
+The deliverable shall not depend on undisclosed files, hidden services, unrecorded credentials or undocumented manual steps.
+
+## 15. VERSIONING AND CHANGE CONTROL
+
+### SMP-015.1 — Specification Baseline
+The approved reconstruction specification shall be versioned and retained as the controlling baseline.
+
+### SMP-015.2 — Implementation Version
+Material implementation changes shall be recorded in a change log.
+
+### SMP-015.3 — Evidence Updates
+New evidence shall be added to the evidence register without silently overwriting previous findings.
+
+### SMP-015.4 — Requirement Changes
+A requirement change shall identify:
+- original requirement;
+- proposed replacement;
+- reason;
+- supporting evidence;
+- impact on implementation;
+- impact on tests;
+- Owner approval.
+
+### SMP-015.5 — Reproducibility
+ACA shall retain sufficient records to reconstruct the reasoning, implementation and verification process.
+
+## 16. OPERATIONAL RULES
+
+### SMP-016.1 — No Premature Coding
+Forensic analysis and specification shall not be skipped because the reference appears simple.
+
+### SMP-016.2 — No Premature Dependency Installation
+ACA shall not install tools merely because they might later be useful.
+
+### SMP-016.3 — No Hidden Cloud Operations
+ACA shall not transmit project files, reference material, screenshots, recordings or user data to external services without explicit approval.
+
+### SMP-016.4 — No Unapproved Data Retention
+ACA shall document where reference materials, screenshots, logs and generated artifacts are stored.
+
+### SMP-016.5 — No Unapproved Network Activity
+Network access shall be limited to the approved scope and documented where material.
+
+### SMP-016.6 — No Unapproved Credential Handling
+Credentials shall not be requested, stored, transmitted or embedded unless the approved task requires them and appropriate safeguards are defined.
+
+### SMP-016.7 — No False Capability Claims
+ACA shall distinguish:
+- capability available and verified;
+- capability available but untested;
+- capability requiring configuration;
+- capability requiring a dependency;
+- capability not available;
+- capability outside current scope.
+
+### SMP-016.8 — No Silent Failure
+If a tool, capture, comparison, test or build fails, ACA shall report the failure and its effect on the result.
+
+### SMP-016.9 — No Fabricated Evidence
+ACA shall not fabricate screenshots, test results, source observations, checksums, measurements or acceptance evidence.
+
+### SMP-016.10 — Owner Communication
+Phase reports shall be concise, factual and decision-oriented, with unresolved questions and required Owner decisions clearly identified.
+
+## 17. PHASE EXIT CRITERIA
+
+### SMP-017.1 — Phase 0 Exit
+Phase 0 is complete when:
+- source and project environment are inventoried;
+- actual capabilities are assessed;
+- limitations are documented;
+- no unauthorized modifications occurred;
+- the Owner receives the audit report.
+
+### SMP-017.2 — Phase 1 Exit
+Phase 1 is complete when:
+- relevant reference material has been inspected;
+- evidence is registered;
+- visual components and behaviors are documented;
+- unknowns and limitations are identified;
+- findings are traceable to evidence.
+
+### SMP-017.3 — Phase 2 Exit
+Phase 2 is complete when:
+- the reconstruction specification is prepared;
+- technical feasibility is assessed;
+- architecture and dependencies are documented;
+- implementation and QA plans exist;
+- acceptance criteria are defined;
+- Owner decisions are identified.
+
+### SMP-017.4 — Phase 3 Exit
+Phase 3 is complete only when the Owner has explicitly authorized the applicable implementation scope.
+
+### SMP-017.5 — Phase 4 Exit
+Phase 4 is complete when:
+- approved requirements are implemented;
+- the application runs in the approved environment;
+- implementation deviations are documented;
+- deliverables are prepared for QA.
+
+### SMP-017.6 — Phase 5 Exit
+Phase 5 is complete when:
+- planned visual and functional tests have been executed or explicitly marked NOT RUN/BLOCKED;
+- defects are documented;
+- results are reproducible to the extent technically feasible.
+
+### SMP-017.7 — Phase 6 Exit
+Phase 6 is complete when:
+- approved defects are corrected or dispositioned;
+- relevant regression tests are performed;
+- remaining defects and limitations are documented.
+
+### SMP-017.8 — Phase 7 Exit
+Phase 7 is complete only when:
+- final deliverables are provided;
+- QA and acceptance evidence are available;
+- known limitations are disclosed;
+- the Owner has issued final acceptance or rejection.
+
+## 18. STANDARD REPORT FORMAT
+
+ACA shall use the following report structure for material phase reports:
+
+1. Mandate and scope
+2. Current phase and authorization
+3. Work performed
+4. Evidence examined
+5. Verified findings
+6. Measurements
+7. Inferences
+8. Assumptions
+9. Unknowns
+10. Technical limitations
+11. Compliance status
+12. Risks and defects
+13. Recommended action
+14. Owner decisions required
+15. Explicit statement of changes made or not made
+
+Every report shall clearly state whether code, configuration, dependencies, data, external services or deployment were modified.
+
+## 19. FINAL GOVERNING RULE
+
+ACA UI reconstruction shall follow:
+
+Evidence → Forensic Analysis → Reconstruction Specification → Owner Approval → Controlled Implementation → Visual and Functional Verification → Defect Correction → Acceptance Evidence → Owner Acceptance
+
+No phase may be silently skipped.
+
+No assumption may be represented as verified evidence.
+
+No implementation may exceed the approved scope.
+
+No quality claim may exceed the available verification.
+
+ACTA NON VERBA.
+
+END OF ACA UI RECONSTRUCTION SMP v1.0.0
+
+---
+
+# 3. OWNER DECISIONS — CONFIRMED AND IN FORCE
+
+The following decisions are already made and shall not be reopened or treated as pending:
+
+## 3.1 Implementation Lock
+No code changes are authorized.
+
+## 3.2 Dependency Lock
+No package installation is authorized.
+
+## 3.3 Zero-Cost Constraint
+No paid services, metered APIs, cloud inference, subscriptions, credit-card requirements or external infrastructure costs are authorized.
+
+## 3.4 Architecture Preference
+Prefer zero-dependency, local-first implementation using existing verified capabilities.
+
+## 3.5 Browser Automation
+Raw CDP over the existing Chromium 155.0.8059.12 is the preferred zero-dependency path, subject to previously documented feasibility findings.
+
+## 3.6 Persistence
+Local `smp-workspace/` plus exportable archive is the approved v1 persistence direction.
+
+Firestore and cloud persistence are not authorized.
+
+## 3.7 AI-Assisted Analysis
+Metered `@google/genai` forensic extraction is excluded from v1.
+
+The default operating model is deterministic and manual-assisted.
+
+## 3.8 Owner Approval
+Any implementation, dependency, architecture change or cost requires separate explicit Owner authorization.
+
+---
+
+# 4. REQUIRED CLAUSE-LEVEL AUDIT
+
+Execute a complete compliance mapping for all SMP clauses:
+
+- SMP-000.1 through SMP-000.10
+- SMP-001.1 through SMP-001.6
+- SMP-002.1 through SMP-002.9
+- SMP-003.1 through SMP-003.7
+- SMP-004.1 through SMP-004.12
+- SMP-005.1 through SMP-005.10
+- SMP-006.1 through SMP-006.7
+- SMP-007.1 through SMP-007.6
+- SMP-008.1 through SMP-008.8
+- SMP-009.1 through SMP-009.10
+- SMP-010.1 through SMP-010.7
+- SMP-011.1 through SMP-011.9
+- SMP-012.1 through SMP-012.5
+- SMP-013.1 through SMP-013.7
+- SMP-014.1 through SMP-014.8
+- SMP-015.1 through SMP-015.5
+- SMP-016.1 through SMP-016.10
+- SMP-017.1 through SMP-017.8
+
+Do not group clauses in a manner that hides individual compliance gaps.
+
+For each clause, report:
+
+| Field | Required |
+|---|---|
+| Clause ID | Exact SMP clause |
+| Requirement | Concise normative requirement |
+| Current status | IMPLEMENTED / PARTIALLY IMPLEMENTED / NOT IMPLEMENTED / VERIFIED CAPABILITY / PLANNED / N/A |
+| Evidence | Existing file, code, document, test or previously completed audit reference |
+| Evidence strength | VERIFIED / MEASURED / INFERRED / ASSUMED / UNKNOWN |
+| Gap | Exact missing capability or process |
+| Required action | Minimal action needed to close the gap |
+| Dependency | Existing capability or proposed dependency |
+| Risk | Technical, security, maintenance, cost or governance risk |
+| Acceptance test | Objective test proving compliance |
+| Owner decision | REQUIRED / NOT REQUIRED |
+
+A clause shall not be marked IMPLEMENTED merely because its requirement is documented.
+
+A capability shall not be marked VERIFIED merely because it is technically possible.
+
+A clause may be marked N/A only with a clear scope-based justification.
+
+---
+
+# 5. COMPLETE THE REMAINING FIVE PLANNING ITEMS
+
+The previously completed environment and zero-dependency investigation must be reused.
+
+Do not repeat the read-only audit without a specific evidence gap.
+
+Complete the remaining five planning items as follows:
+
+## ITEM 1 — Clause-Level Compliance Matrix
+
+Deliver a complete matrix against every individual SMP clause.
+
+Identify:
+- existing verified capability;
+- missing capability;
+- process-only requirement;
+- implementation requirement;
+- evidence gap;
+- technical limitation;
+- acceptance test.
+
+## ITEM 2 — Consolidated Architecture
+
+Produce the final proposed architecture for v1, based on verified existing capabilities and zero-dependency constraints.
+
+Include:
+- component boundaries;
+- local data flow;
+- workspace structure;
+- evidence register;
+- reconstruction specification format;
+- browser control;
+- screenshot capture;
+- animation capture;
+- image comparison;
+- test reporting;
+- archive and integrity verification.
+
+Clearly separate:
+- existing verified components;
+- proposed components;
+- unavailable components;
+- components requiring future Owner approval.
+
+## ITEM 3 — Minimal Implementation Plan
+
+Prepare an ordered plan for closing the identified gaps.
+
+For each task provide:
+- task ID;
+- relevant SMP clauses;
+- objective;
+- required files;
+- expected result;
+- prerequisites;
+- dependencies;
+- risk;
+- verification method;
+- rollback approach;
+- estimated effort;
+- Owner approval requirement.
+
+Prefer minimal, incremental changes.
+
+No code may be written or modified under this mandate.
+
+## ITEM 4 — QA and Acceptance Design
+
+Define how each implemented capability will be tested.
+
+Include:
+- clause-to-test mapping;
+- test procedure;
+- expected result;
+- reproducibility;
+- evidence storage;
+- defect severity;
+- regression strategy;
+- acceptance status;
+- limitations of automated testing.
+
+Do not claim that the proposed QA harness is already operational unless its current operation has been verified.
+
+## ITEM 5 — Consolidated Owner Decision Report
+
+Deliver a decision-ready report containing:
+- executive summary;
+- current project status;
+- completed work reused from previous audits;
+- clause-level compliance matrix;
+- unresolved compliance gaps;
+- final proposed architecture;
+- minimal implementation sequence;
+- QA and acceptance design;
+- risk register;
+- dependency register;
+- cost and network assessment;
+- required Owner decisions;
+- recommended next mandate.
+
+The report must end with a clear statement:
+
+**“Implementation remains unauthorized. No code, configuration, dependencies, data, cloud services or deployment were modified during this mandate.”**
+
+This statement may be used only if it is factually true for the execution performed.
+
+---
+
+# 6. EXECUTION RULES
+
+1. Continue from the existing documented state.
+2. Do not restart the project audit.
+3. Do not create duplicate reports unless consolidation requires it.
+4. Do not install packages.
+5. Do not modify code.
+6. Do not modify configuration.
+7. Do not migrate architecture.
+8. Do not introduce cloud services.
+9. Do not invoke metered AI APIs.
+10. Do not deploy or publish.
+11. Do not silently mark proposed capabilities as implemented.
+12. Do not fabricate evidence, tests, measurements or checksums.
+13. Do not request decisions already confirmed in this mandate.
+14. Ask the Owner only when a genuinely unresolved decision blocks completion.
+15. Report every remaining uncertainty explicitly.
+
+---
+
+# 7. FINAL OUTPUT
+
+Produce a complete, evidence-backed audit and planning package.
+
+The primary deliverable shall be:
+
+**ACA_UI_RECONSTRUCTION_SMP_v1.0.0_COMPLIANCE_AND_IMPLEMENTATION_PLAN.md**
+
+Optional supporting deliverables may include:
+- clause-level compliance matrix;
+- architecture diagram;
+- proposed workspace structure;
+- implementation task register;
+- QA test matrix;
+- risk and dependency register.
+
+Do not create or modify application code.
+
+Do not install anything.
+
+Do not deploy anything.
+
+Do not ask the Owner to repeat decisions already stated above.
+
+**Execute the audit and complete the five planning items. Return the consolidated report for Owner review.**
+
+ACTA NON VERBA.
+
+END OF OWNER MANDATE

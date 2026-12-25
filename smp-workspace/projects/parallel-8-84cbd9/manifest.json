@@ -1,0 +1,21 @@
+{
+  "schemaVersion": "1.0.0",
+  "smpVersion": "1.0.0",
+  "id": "parallel-8-84cbd9",
+  "name": "Parallel 8",
+  "description": "stress",
+  "targetClassification": "local_standalone",
+  "phase": "P0",
+  "activeSpecVersion": 0,
+  "activeSpecFile": null,
+  "activeSpecSha256": null,
+  "createdAt": "2026-12-24T18:51:36.619Z",
+  "updatedAt": "2026-12-24T18:51:36.619Z",
+  "storageNote": "Local-only persistence under smp-workspace/. Container storage is ephemeral across cloud redeploys; export .tar.gz archives for durable backup.",
+  "ledgerTips": {
+    "operations": {
+      "seq": 1,
+      "entryHash": "57e3af5de297e245f59b518c7d2defa61a1703bd0852437951aa72a0aa55fc4d"
+    }
+  }
+}

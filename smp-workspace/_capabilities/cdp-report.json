@@ -1,0 +1,83 @@
+{
+  "executedAt": "2026-12-24T18:53:07.850Z",
+  "executablePath": "/ms-playwright/chrome-headless-shell-linux64/chrome-headless-shell",
+  "browserVersion": {
+    "protocolVersion": "1.3",
+    "product": "HeadlessChrome/155.0.8059.12",
+    "revision": "@384c82079f60e0b79cdca6e49efd5cfceefa5b74",
+    "jsVersion": "15.5.35.7"
+  },
+  "allPassed": true,
+  "checks": [
+    {
+      "domain": "Browser",
+      "command": "Browser.getVersion",
+      "status": "VERIFIED",
+      "durationMs": 19,
+      "evidence": "HeadlessChrome/155.0.8059.12 (CDP 1.3)"
+    },
+    {
+      "domain": "Target",
+      "command": "Target.createTarget + attachToTarget",
+      "status": "VERIFIED",
+      "durationMs": 22,
+      "evidence": "targetId=90BB438A... sessionId=08228BBC..."
+    },
+    {
+      "domain": "Domains",
+      "command": "Page/Runtime/DOM/CSS/Network/Log.enable",
+      "status": "VERIFIED",
+      "durationMs": 81,
+      "evidence": "All 6 CDP domains enabled"
+    },
+    {
+      "domain": "Page",
+      "command": "Page.navigate",
+      "status": "VERIFIED",
+      "durationMs": 67,
+      "evidence": "Loaded loopback http://127.0.0.1:54222/"
+    },
+    {
+      "domain": "Emulation",
+      "command": "setDeviceMetricsOverride + setEmulatedMedia",
+      "status": "VERIFIED",
+      "durationMs": 11,
+      "evidence": "1280x720 DPR=1, prefers-reduced-motion=reduce confirmed"
+    },
+    {
+      "domain": "Page",
+      "command": "Page.captureScreenshot",
+      "status": "VERIFIED",
+      "durationMs": 86,
+      "evidence": "PNG 6545 bytes, sha256=c953d66107d69e5e..."
+    },
+    {
+      "domain": "DOM/CSS",
+      "command": "DOM.querySelector + CSS.getComputedStyleForNode",
+      "status": "VERIFIED",
+      "durationMs": 10,
+      "evidence": "#box computed width=180px, props=486"
+    },
+    {
+      "domain": "Input",
+      "command": "Input.dispatchMouseEvent",
+      "status": "VERIFIED",
+      "durationMs": 13,
+      "evidence": "Click dispatched at (29,11) -> state='Clicked'"
+    },
+    {
+      "domain": "Runtime/Network",
+      "command": "exceptionThrown + 404 observation",
+      "status": "VERIFIED",
+      "durationMs": 258,
+      "evidence": "Exception=caught, 404=caught, requests=2 (loopback only)"
+    },
+    {
+      "domain": "Page",
+      "command": "Page.startScreencast",
+      "status": "VERIFIED",
+      "durationMs": 362,
+      "evidence": "Received 2 screencast frame(s)"
+    }
+  ]
+}

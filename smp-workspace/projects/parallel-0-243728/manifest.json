@@ -1,0 +1,25 @@
+{
+  "schemaVersion": "1.0.0",
+  "smpVersion": "1.0.0",
+  "id": "parallel-0-243728",
+  "name": "Parallel 0",
+  "description": "stress",
+  "targetClassification": "local_standalone",
+  "phase": "P0",
+  "activeSpecVersion": 1,
+  "activeSpecFile": "specs/reconstruction-spec.v1.json",
+  "activeSpecSha256": "f17969658205d69037cd1c78895aa08106f03f19d270e4848dac9faade439249",
+  "createdAt": "2026-12-24T18:53:04.065Z",
+  "updatedAt": "2026-12-24T18:53:04.122Z",
+  "storageNote": "Local-only persistence under smp-workspace/. Container storage is ephemeral across cloud redeploys; export .tar.gz archives for durable backup.",
+  "ledgerTips": {
+    "operations": {
+      "seq": 3,
+      "entryHash": "df6f1b142f05bfead883fadfc7c7e131a10ad502634073f47f5277830a43d640"
+    },
+    "stops": {
+      "seq": 10,
+      "entryHash": "46a85812a42b829a5177bd5944a5ce7012b8da7ccd228ee227dfb1774affd637"
+    }
+  }
+}

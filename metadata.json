@@ -1,0 +1,6 @@
+{
+  "name": "ACA UI Reconstruction Control Plane",
+  "description": "Local-first, zero-dependency governance and intake workbench implementing ACA UI Reconstruction SMP v1.0.0 Batch 1.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

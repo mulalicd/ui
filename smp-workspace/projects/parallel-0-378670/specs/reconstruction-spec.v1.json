@@ -1,0 +1,13 @@
+{
+  "schemaVersion": "1.0.0",
+  "specVersion": 1,
+  "projectId": "parallel-0-378670",
+  "title": "Stress Spec",
+  "summary": "Concurrent safe spec draft",
+  "targetClassification": "local_standalone",
+  "evidenceLabel": "MEASURED",
+  "openUnknowns": [],
+  "linkedSourceIds": [],
+  "createdAt": "2026-12-24T18:32:04.230Z",
+  "specSha256": "68d5d7593ffec2512044f24824d37d34bfc163a37eb34088221b68004f9e2a61"
+}
